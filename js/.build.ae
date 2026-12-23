@@ -24,7 +24,7 @@ aether_root_() -> string {
     return ""
 }
 
-aeb(cap) {
+aeb(cap, os) {
     bldr.build() {
         dep("rom/.build.ae")
         c.program() {
